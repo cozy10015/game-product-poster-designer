@@ -23,6 +23,36 @@ game-product-poster-designer/
 ├── QUICKSTART.md
 ├── LICENSE
 ├── .gitignore
+├── assets/
+│   ├── character_ref.png
+│   ├── character_01_sheet.jpeg
+│   ├── product-ref-01.png
+│   ├── product-ref-02.png
+│   ├── product-ref-03.jpg
+│   ├── product-ref-04.png
+│   ├── result-01-male.jpeg
+│   ├── result-02-female.jpeg
+│   ├── result-03-male.jpeg
+│   └── result-04-male.jpeg
+├── src/
+│   ├── game-product-poster-designer/
+│   │   └── SKILL.md                           # Main poster designer skill (with character-sheet handoff)
+│   └── character-sheet-director/
+│       └── SKILL.md                           # Companion identity-lock skill (Thai UI, English prompts)
+├── references/
+│   └── integration-workflow.md                # Exact DNA -> Sheet -> Poster handoff rules
+└── examples/
+    ├── prompt-thai.md                         # Thai poster prompt template
+    ├── prompt-english.md                      # English poster prompt template
+    └── step-by-step-example.md                # Full walkthrough (CHARACTER 01 + M134 HD845A)
+```
+
+```text
+game-product-poster-designer/
+├── README.md
+├── QUICKSTART.md
+├── LICENSE
+├── .gitignore
 ├── src/
 │   ├── game-product-poster-designer/
 │   │   └── SKILL.md                           # Main poster designer skill (with character-sheet handoff)
@@ -43,3 +73,24 @@ See [QUICKSTART.md](./QUICKSTART.md) for setup instructions, copy-paste prompt t
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+
+---
+
+## 🖼️ Step-by-Step Visual Showcase (`assets/`)
+
+All reference and output images below are bundled inside `assets/` in this repository:
+
+### Step 1 — Character Identity & Reference Sheet
+| Character Reference | Locked Character Sheet |
+| :---: | :---: |
+| ![Character Ref](./assets/character_ref.png) | ![Character 01 Sheet](./assets/character_01_sheet.jpeg) |
+
+### Step 2 — Product & Package References
+| Product Ref 01 | Product Ref 02 | Product Ref 03 | Product Ref 04 |
+| :---: | :---: | :---: | :---: |
+| ![Product Ref 01](./assets/product-ref-01.png) | ![Product Ref 02](./assets/product-ref-02.png) | ![Product Ref 03](./assets/product-ref-03.jpg) | ![Product Ref 04](./assets/product-ref-04.png) |
+
+### Step 3 — Generated Poster Results
+| Result 01 (Male) | Result 02 (Female) | Result 03 (Male) | Result 04 (Male) |
+| :---: | :---: | :---: | :---: |
+| ![Result 01 Male](./assets/result-01-male.jpeg) | ![Result 02 Female](./assets/result-02-female.jpeg) | ![Result 03 Male](./assets/result-03-male.jpeg) | ![Result 04 Male](./assets/result-04-male.jpeg) |
