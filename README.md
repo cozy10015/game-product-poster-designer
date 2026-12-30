@@ -1,4 +1,4 @@
-# 🎮 Game Product Poster Designer (Integrated Edition v2.0.0)
+# 🎮 Game Product Poster Designer (Integrated Edition v2.1.0)
 
 Repository: `https://github.com/cozy10015/game-product-poster-designer`
 
@@ -34,25 +34,6 @@ game-product-poster-designer/
 │   ├── result-02-female.jpeg
 │   ├── result-03-male.jpeg
 │   └── result-04-male.jpeg
-├── src/
-│   ├── game-product-poster-designer/
-│   │   └── SKILL.md                           # Main poster designer skill (with character-sheet handoff)
-│   └── character-sheet-director/
-│       └── SKILL.md                           # Companion identity-lock skill (Thai UI, English prompts)
-├── references/
-│   └── integration-workflow.md                # Exact DNA -> Sheet -> Poster handoff rules
-└── examples/
-    ├── prompt-thai.md                         # Thai poster prompt template
-    ├── prompt-english.md                      # English poster prompt template
-    └── step-by-step-example.md                # Full walkthrough (CHARACTER 01 + M134 HD845A)
-```
-
-```text
-game-product-poster-designer/
-├── README.md
-├── QUICKSTART.md
-├── LICENSE
-├── .gitignore
 ├── src/
 │   ├── game-product-poster-designer/
 │   │   └── SKILL.md                           # Main poster designer skill (with character-sheet handoff)

@@ -1,4 +1,4 @@
-# ⚡ Quick Start Guide (v2.0.0 Integrated)
+# ⚡ Quick Start Guide (v2.1.0 Integrated)
 
 ## 1. Install Both Skills
 
@@ -52,8 +52,8 @@ Recreate this attached poster:
 ```bash
 git clone https://github.com/cozy10015/game-product-poster-designer.git
 cd game-product-poster-designer
-# Copy all extracted files from game-product-poster-designer-v2.0.0.zip into this folder
+# Copy all extracted files from game-product-poster-designer-v2.1.0-fixed.zip into this folder
 git add .
-git commit -m "v2.0.0: Integrate character-sheet-director with game-product-poster-designer"
+git commit -m "v2.1.0: Integrated skills with assets showcase and aligned documentation"
 git push origin main
 ```
